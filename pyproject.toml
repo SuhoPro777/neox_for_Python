@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neox"
+version = "0.1.0"
+description = "My awesome Python library"
+readme = "README.md"
+author = [{ name = "Javlonbek" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Homepage = "https//github.com/suhoPro777/neox"
